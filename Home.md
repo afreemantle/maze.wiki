@@ -3,6 +3,6 @@ Welcome to the maze wiki!
 
 Roadmap:
 
-* grammer
+* grammar
 * parser
 * scanner
